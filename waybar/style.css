@@ -1,0 +1,75 @@
+@define-color background rgba(6, 12, 22, 0.6);
+@define-color foreground rgba(220, 235, 245, 1);
+@define-color ice-deep   rgba(60, 140, 185, 0.8);
+@define-color ice-light  rgba(110, 210, 240, 1);
+@define-color silver     #a5c4d4;
+@define-color bright     #e6f4f8;
+
+* {
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 12px;
+  font-weight: bold;
+}
+
+window#waybar {
+  background-color: transparent;
+  color: @foreground;
+}
+
+/* Desain Kotak Kapsul Terpisah untuk Setiap Modul */
+#pulseaudio,
+#network,
+#cpu,
+#memory,
+#temperature,
+#backlight,
+#battery,
+#clock {
+  background-color: @background;
+  color: @foreground;
+  padding: 2px 10px;
+  margin: 2px 3px;
+  border-radius: 8px;
+  border: 1px solid rgba(110, 210, 240, 0.15);
+}
+
+/* Warna Aksen Khusus per Modul */
+#pulseaudio {
+  color: @ice-light;
+  border-color: rgba(110, 210, 240, 0.3);
+}
+
+#network {
+  color: @silver;
+}
+
+#cpu {
+  color: @ice-deep;
+}
+
+#memory {
+  color: @bright;
+}
+
+#temperature {
+  color: @ice-light;
+}
+
+#backlight {
+  color: @ice-deep;
+}
+
+#battery {
+  color: @silver;
+}
+
+#battery.charging {
+  color: @bright;
+  background-color: rgba(60, 140, 185, 0.3);
+}
+
+#clock {
+  color: @bright;
+  background-color: rgba(110, 210, 240, 0.15);
+  border: 1px solid rgba(110, 210, 240, 0.4);
+}
